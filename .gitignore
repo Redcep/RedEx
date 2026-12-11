@@ -1,0 +1,25 @@
+# Build outputs
+build/
+build_pic/
+*.o
+*.a
+*.so
+REDEX/redex_inject_fast
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime workspace (readfile/writefile scratch files)
+workspace/
+REDEX/workspace/
+
+# Backups / editor / OS junk
+*.bak
+*.bak.*
+*~
+*.swp
+.vscode/
+.idea/
+.DS_Store

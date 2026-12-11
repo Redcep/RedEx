@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=RedEx Injector
+Comment=Simple Lua injector for RedShed/Roblox
+# Edit the two paths below to match your local checkout before installing this
+# file (for example, copy it into ~/.local/share/applications/).
+Exec=/path/to/RedEx_src/REDEX/redex_gui.sh
+Path=/path/to/RedEx_src/REDEX
+Terminal=false
+Categories=Development;Utility;
+Keywords=roblox;redshed;lua;inject;
